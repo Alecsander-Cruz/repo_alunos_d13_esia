@@ -21,8 +21,7 @@ O Claude Code desta janela orientou as etapas, gravou no arquivo o texto que eu 
 ### Acréscimos da IA na rodada 1 (`rodada-1-ia.md`)
 
 - Pediu "ao menos um exemplo" resolvido, e a decisão do responsável pede dois: um de soma 4 e outro de soma 5.
-- Sugeriu o T4 (soma 2, baixa) como exemplo, que a decisão não pede.
-- Propôs um critério que não está nas regras nem nas decisões: a pessoa nova acertar a prioridade de um registro que ainda não viu.
+- Propôs um critério que não está nas regras nem nas decisões: a pessoa nova acertar a prioridade de um registro que ainda não viu, por exemplo o T4 (soma 2, baixa). O T4 aparece nessa proposta como registro de teste, e a decisão não pede nenhum exemplo de soma 2.
 
 Conferi `caso/regras.md` e não achei regra de negócio inventada (prazo, e-mail, administrador, banco de dados ou autenticação).
 

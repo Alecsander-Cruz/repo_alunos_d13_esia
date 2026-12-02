@@ -11,6 +11,4 @@ A IA (o Claude Code que me guiou) sugeriu reescrever o C3 para aceitar só palav
 
 ## Sugestão da IA rejeitada ou desnecessária
 
-Na rodada 1 da aula 3 (`aula-3/rodada-1-ia.md`), a IA fez duas sugestões que rejeitei:
-- **O T4 como exemplo** (soma 2, `baixa`): a decisão da demanda B pede só um exemplo de soma 4 e outro de soma 5, e o T4 não atende nenhum deles.
-- **Um critério sobre a pessoa nova acertar a prioridade de um registro que ainda não viu:** esse critério não está nas regras (`caso/regras.md`) nem nas decisões (`caso/decisoes-confirmadas.md`). Aceitá-lo seria acrescentar requisito sem decisão do responsável.
+Na rodada 1 da aula 3 (`aula-3/rodada-1-ia.md`), a IA propôs um critério: a pessoa nova acertar a prioridade de um registro que ainda não viu, por exemplo o T4 (soma 2, `baixa`). Rejeitei porque esse critério não está nas regras (`caso/regras.md`) nem nas decisões (`caso/decisoes-confirmadas.md`). Aceitá-lo seria acrescentar requisito sem decisão do responsável. O T4 também não entrou como exemplo: nenhum critério da v2 precisa dele, ao contrário do T2, que o C1 usa como caso normal.
