@@ -9,6 +9,7 @@
 
 Escolhi a demanda B (explicar a prioridade, R1) e pedi à IA uma história e três critérios (`rodada-1-ia.md`). Só depois abri `caso/decisoes-confirmadas.md`, escrevi a `especificacao-v1.md` e fiz o papel do colega: executei a v1 em outra janela e guardei a resposta em `resposta-colega.md`.
 O Claude Code desta janela orientou as etapas, gravou no arquivo o texto que eu ditei e apontou fraquezas. As decisões foram minhas, mas adotei dele o formato das linhas de critério (registros T2, T5 e T6 e a conta na conferência) e o exemplo de C3 sobre prazo.
+
 ## 2. O que conferi
 
 | Critério | Evidência: trecho, linha ou cálculo | Passou? |
