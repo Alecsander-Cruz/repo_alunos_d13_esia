@@ -1,6 +1,6 @@
 # Especificação curta
 
-Responsável: Alecsander D. Cruz · Versão: v2 da Atividade 1, com a técnica escolhida · Tarefa: explicação da demanda B
+Responsável: Alecsander D. Cruz · Versão: v2 da Atividade 1, com a técnica escolhida · Data: v2 em 02/12/2026; técnica acrescentada em 03/12/2026 · Tarefa: explicação da demanda B
 
 ## Necessidade e objetivo
 Uma nova pessoa precisa entender os critérios de avaliação para definir a prioridade dos casos de Fila Clara.
