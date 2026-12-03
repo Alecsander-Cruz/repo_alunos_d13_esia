@@ -63,8 +63,8 @@ Soma dos rascunhos: 25 acertos. Soma das versões finais: 27. A revisão corrigi
 - O aluno conferiu que cada tabela de B vem de uma janela diferente.
 - O impacto de D7 saiu 3 em quase todas as tentativas, e o gabarito dá 2. A prioridade (alta) bate, mas o motivo não.
 - Condição: 2 modelos (Sonnet e Opus), 2 tentativas cada, em A, B e C. Effort medium em todas.
-- O aluno confirmou que os modelos leram apenas o `entrada.md`, na pasta `C:\experimento-aula2\`. Nenhuma tentativa está contaminada.
-- As tabelas de C estão em `C:\experimento-aula2\tabelas-tec-C.md` e foram copiadas para `respostas.md`. As saídas do guia (Opus, 06/11/2026) não entram na contagem.
+- O aluno confirmou que os modelos leram apenas o `entrada.md`, na pasta `C:\experimentos-curso-ESIA\experimento-aula2\`. Nenhuma tentativa está contaminada. As pastas dos experimentos foram movidas depois da execução, de `C:\` para `C:\experimentos-curso-ESIA\`.
+- As tabelas de C estão em `C:\experimentos-curso-ESIA\experimento-aula2\tabelas-tec-C.md` e foram copiadas para `respostas.md`. As saídas do guia (Opus, 06/11/2026) não entram na contagem.
 
 ## Escolha de técnica
 

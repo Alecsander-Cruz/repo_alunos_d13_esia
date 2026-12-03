@@ -1,6 +1,6 @@
 # Aula 2 · Respostas das tentativas
 
-Cada tentativa numa conversa nova (`/clear`), na pasta `C:\experimento-aula2\`, com `entrada.md`. Effort: medium.
+Cada tentativa numa conversa nova (`/clear`), na pasta `C:\experimentos-curso-ESIA\experimento-aula2\`, com `entrada.md`. Effort: medium. A pasta foi movida depois da execução, de `C:\` para `C:\experimentos-curso-ESIA\`.
 
 ## Técnica A · pedido direto (`pedido-A.txt`)
 
@@ -114,7 +114,7 @@ Rodada refeita. Cada tabela vem de uma janela diferente.
 
 ## Técnica C · revisão em dois turnos (`pedido-C-turno1.txt` + `pedido-C-turno2.txt`)
 
-Cada tentativa: conversa nova, turno 1 (rascunho), turno 2 na mesma conversa (versão final). A versão final é a que conta para os acertos. Fonte: `C:\experimento-aula2\tabelas-tec-C.md`.
+Cada tentativa: conversa nova, turno 1 (rascunho), turno 2 na mesma conversa (versão final). A versão final é a que conta para os acertos. Fonte: `C:\experimentos-curso-ESIA\experimento-aula2\tabelas-tec-C.md`.
 
 ### C, tentativa 1 · Sonnet 5.5 (modelo 1)
 

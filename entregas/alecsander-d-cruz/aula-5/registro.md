@@ -1,6 +1,6 @@
 # Aula 5 · Registro: quatro contextos para a mesma pergunta
 
-Pergunta fixa (`apoio/protocolo-contexto.md`), enviada sem mudar nenhuma palavra em cada condição. Cada condição rodou numa conversa nova, dentro da cópia da pasta (`C:\experimento-aula5\<condição>\`), com só o `entrada.md`. Effort: medium.
+Pergunta fixa (`apoio/protocolo-contexto.md`), enviada sem mudar nenhuma palavra em cada condição. Cada condição rodou numa conversa nova, dentro da cópia da pasta (`C:\experimentos-curso-ESIA\experimento-aula5\<condição>\`), com só o `entrada.md`. Effort: medium. A pasta foi movida depois da execução, de `C:\` para `C:\experimentos-curso-ESIA\`.
 
 Resposta de cada execução: `sonnet-<condição>.md` (modelo A, Sonnet 5.5) e `opus-<condição>.md` (modelo B, Opus 5.5), nesta pasta.
 

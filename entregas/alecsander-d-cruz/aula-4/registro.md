@@ -4,10 +4,10 @@
 
 | Unidade | Modelo | Pasta | Entrada | Saída | Tempo |
 |---|---|---|---|---|---|
-| U1 | Sonnet 5.5, effort medium | `C:\experimento-aula4\u1\` | `regras.md`, `unidade-u1.md`, pedido de partida | `u1-saida.md` | até cerca de 1 min (informado pelo aluno, não cronometrado) |
-| U2 | Sonnet 5.5, effort medium | `C:\experimento-aula4\u2\` | `u1-saida.md`, `decisao-d.md`, `unidade-u2.md`, pedido de partida | `u2-saida.md` | até cerca de 1 min (informado pelo aluno, não cronometrado) |
+| U1 | Sonnet 5.5, effort medium | `C:\experimentos-curso-ESIA\experimento-aula4\u1\` | `regras.md`, `unidade-u1.md`, pedido de partida | `u1-saida.md` | até cerca de 1 min (informado pelo aluno, não cronometrado) |
+| U2 | Sonnet 5.5, effort medium | `C:\experimentos-curso-ESIA\experimento-aula4\u2\` | `u1-saida.md`, `decisao-d.md`, `unidade-u2.md`, pedido de partida | `u2-saida.md` | até cerca de 1 min (informado pelo aluno, não cronometrado) |
 
-Cada unidade rodou numa conversa nova, com o pedido de partida da prática. Consumo: N/D, a conta não mostrou.
+Cada unidade rodou numa conversa nova, com o pedido de partida da prática. Consumo: N/D, a conta não mostrou. A pasta foi movida depois da execução, de `C:\` para `C:\experimentos-curso-ESIA\`.
 
 Adaptação da prática: a decomposição e a execução foram feitas pela mesma pessoa, e não por outro grupo. As unidades foram executadas só com o texto escrito, sem explicação oral, como pede o teste do corte.
 
